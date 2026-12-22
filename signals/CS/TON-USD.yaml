@@ -4,29 +4,24 @@ sources:
 - source_id: band/macaw
   id: CS:TON-USD
 - source_id: binance
-  id: tonusdc
+  id: gramusdc
   routes:
   - signal_id: CS:USDC-USD
     operation: '*'
 - source_id: binance
-  id: tonusdt
+  id: gramusdt
   routes:
   - signal_id: CS:USDT-USD
     operation: '*'
 - source_id: bybit
-  id: TONUSDT
+  id: GRAMUSDT
   routes:
   - signal_id: CS:USDT-USD
     operation: '*'
 - source_id: coingecko
   id: the-open-network
-- source_id: htx
-  id: tonusdt
-  routes:
-  - signal_id: CS:USDT-USD
-    operation: '*'
 - source_id: okx
-  id: TON-USDT
+  id: GRAM-USDT
   routes:
   - signal_id: CS:USDT-USD
     operation: '*'
